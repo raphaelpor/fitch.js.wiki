@@ -1,5 +1,3 @@
-# Methods available
-
 ## **get(url, config)**
 ### Params
 - **url**
