@@ -47,4 +47,4 @@ jsDelivr
 <script src="https://cdn.jsdelivr.net/g/fitch.js"></script>
 ```
 
-### **Next: [Learn about the methods available](https://github.com/raphaelpor/fitch.js/blob/master/docs/Methods.md).**
+### **Next: [Learn about the methods available](https://github.com/raphaelpor/fitch.js/wiki/Methods-available).**
