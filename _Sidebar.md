@@ -1,3 +1,4 @@
+### Methods
 * [get()](https://github.com/raphaelpor/fitch.js/wiki/Methods-available#geturl-config)
 * [post()](https://github.com/raphaelpor/fitch.js/wiki/Methods-available#posturl-config)
 * [put()](https://github.com/raphaelpor/fitch.js/wiki/Methods-available#puturl-config)
