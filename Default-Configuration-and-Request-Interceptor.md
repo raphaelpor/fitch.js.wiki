@@ -1,4 +1,4 @@
-Fitch.js comes with a method called `init`, which receives a object with a default configuration and a request interceptor for all requests.
+Fitch.js comes with a method called `init`, which receives a object with an default configuration and a request interceptor for all requests.
 
 ## **init({ config, interceptor })**
 ### Params
