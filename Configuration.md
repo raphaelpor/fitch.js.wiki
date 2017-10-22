@@ -95,3 +95,5 @@ Customise your request with native Fetch options:
 **referrer** - [See more at MDN](https://developer.mozilla.org/en-US/docs/Web/API/GlobalFetch/fetch).
 
 **referrerPolicy** - [See more at MDN](https://developer.mozilla.org/en-US/docs/Web/API/GlobalFetch/fetch).
+
+### **Next: [Learn about Default Configuration and Request Interceptor](https://github.com/raphaelpor/fitch.js/wiki/Default-Configuration-and-Request-Interceptor).**
